@@ -68,7 +68,7 @@
 <td width="52%" valign="top">
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&duration=2600&pause=900&color=FFD700&center=true&vCenter=true&width=420&lines=Fronted+Devlopment+%26+Computer+Science;ML+%7C+Programming+%7C+DSA;Developing+Frontend+Softwares" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&duration=2600&pause=900&color=FFD700&center=true&vCenter=true&width=420&lines=Fronted+Devlopment+%26+Computer+Science;ML+%7C+Programming+%7C+DSA;Aspiring+Software+Engineer" />
 </p>
 
 <p align="center">
