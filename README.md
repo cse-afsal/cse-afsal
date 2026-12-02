@@ -36,7 +36,6 @@
 <img src="https://img.icons8.com/?size=100&id=2xFS7aynbwiR&format=png&color=12B886" width="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40"/>
-<img src="https://www.svgrepo.com/show/374065/scilab.svg" width="40"/>
 
 <img src="https://img.shields.io/badge/EEZ_Studio-EDA-blue?style=flat-square"/>
 <img src="https://img.shields.io/badge/LTspice-EDA-red?style=flat-square"/>
