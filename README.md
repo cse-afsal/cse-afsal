@@ -10,7 +10,7 @@
 <td width="48%" valign="top">
 
 ### 🎯 Current Focus
-- Data Structures & Algorithms with Python
+- Data Structures &  Algorithms with Python
 - AI based Projects 
 - Project Development in Python with AI
 - Firebase For App Development
